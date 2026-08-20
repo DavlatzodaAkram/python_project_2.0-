@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Environment / IDE
+.vscode/
+.idea/
+.gradio/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extra templates
+ml-api-project/
